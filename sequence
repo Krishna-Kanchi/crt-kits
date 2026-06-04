@@ -1,0 +1,17 @@
+o = '''triple quotes
+multiline comments
+also strings'''
+print(o)
+print(type(o))
+pin = {"pavan":"4309" ,"Vignesh":"4311"}
+print(pin)
+print(type(pin))
+a=True
+print(a)
+print(type(a))
+print(True+True)
+range1 = range(0,11,2)
+print(range1)
+print(type(range1))
+for i in range1:
+    print(i)

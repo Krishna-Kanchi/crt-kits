@@ -1,0 +1,12 @@
+n = 9
+print(type(n), n)
+n = float(n)
+print(type(n), n)
+n = str(n)
+print(type(n), n)
+n = complex(n)
+print(type(n), n)
+n = oct(n)
+print(type(n), n)
+n = hex(n)
+print(type(n), n)
